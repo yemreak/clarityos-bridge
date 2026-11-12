@@ -1,5 +1,7 @@
 # ClarityOS Bridge
 
+> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+
 TCP server bridge for VSCode API access from CLI. Built for AI agents.
 
 ## Installation
