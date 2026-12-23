@@ -1,6 +1,6 @@
 # ClarityOS Bridge
 
-> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Your agent works. You stay in flow. <!-- optionos -->
 
 TCP server bridge for VSCode API access from CLI. Built for AI agents.
 
